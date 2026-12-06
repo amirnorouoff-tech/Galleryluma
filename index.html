@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMA | جواهرات طلای مینیمال</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Vazirmatn:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Reset & Variables */
+        :root {
+            --gold: #C5A059;
+            --gold-dark: #a37e3a;
+            --bg-light: #F9F5EC;
+            --bg-cream: #F0E6D2;
+            --text-dark: #2D2D2D;
+            --text-gray: #666;
+            --font-en: 'Playfair Display', serif;
+            --font-fa: 'Vazirmatn', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-fa);
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+            background-color: rgba(249, 245, 236, 0.95);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+        }
+
+        .nav-logo img {
+            height: 60px;
+            width: auto;
+            border-radius: 50%;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            width: 100%;
+            height: 80vh;
+            background-image: url('./Header.png'); /* مسیر تصویر هدر */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero-content {
+            background: rgba(249, 245, 236, 0.7);
+            backdrop-filter: blur(5px);
+            padding: 40px 60px;
+            border-radius: 10px;
+            border: 1px solid var(--gold);
+        }
+
+        .hero-logo {
+            height: 100px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-family: var(--font-en);
+            font-size: 3.5rem;
+            color: var(--gold-dark);
+            letter-spacing: 5px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-dark);
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 35px;
+            background-color: var(--gold);
+            color: #fff;
+            border-radius: 30px;
+            font-weight: 700;
+            transition: background 0.3s;
+            border: 1px solid var(--gold);
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--gold-dark);
+        }
+
+        /* About Section */
+        .about {
+            padding: 80px 10%;
+            text-align: center;
+            background-color: var(--bg-cream);
+        }
+
+        .section-title {
+            font-family: var(--font-en);
+            font-size: 2.5rem;
+            color: var(--gold-dark);
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            color: var(--text-gray);
+        }
+
+        /* Services Section */
+        .services {
+            padding: 80px 10%;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 30px;
+            background-color: var(--bg-light);
+        }
+
+        .service-card {
+            background: #fff;
+            padding: 40px 20px;
+            border-radius: 10px;
+            text-align: center;
+            width: 250px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border-top: 3px solid var(--gold);
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .service-card h3 {
+            font-family: var(--font-en);
+            color: var(--gold-dark);
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        /* Gallery Section (Simulated) */
+        .gallery {
+            padding: 80px 10%;
+            text-align: center;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .gallery-item {
+            background: var(--bg-cream);
+            height: 300px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold-dark);
+            font-family: var(--font-en);
+            font-size: 1.2rem;
+            border: 1px dashed var(--gold);
+        }
+
+        /* Footer / Contact */
+        footer {
+            background-color: #2D2D2D;
+            color: #fff;
+            padding: 60px 10% 20px;
+            text-align: center;
+        }
+
+        .footer-logo {
+            height: 80px;
+            margin-bottom: 20px;
+            border-radius: 50%;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.1rem;
+        }
+
+        .contact-item a:hover {
+            color: var(--gold);
+        }
+
+        .contact-item i {
+            color: var(--gold);
+            font-size: 1.3rem;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 20px;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        .footer-bottom span {
+            color: var(--gold);
+            font-weight: bold;
+            font-family: var(--font-en);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2.5rem; }
+            .hero-content { padding: 30px 20px; }
+            .contact-info { flex-direction: column; gap: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-logo">
+            <a href="#"><img src="./logo.png" alt="LUMA Logo"></a> <!-- مسیر لوگو -->
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">خانه</a></li>
+            <li><a href="#about">درباره ما</a></li>
+            <li><a href="#services">خدمات</a></li>
+            <li><a href="#contact">تماس با ما</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <img src="./logo.png" alt="LUMA Logo" class="hero-logo"> <!-- مسیر لوگو -->
+            <h1>LUMA</h1>
+            <p>طراحی، تولید و فروش جواهرات خاص و مینیمال</p>
+            <a href="#services" class="btn">مشاهده خدمات</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2 class="section-title">درباره LUMA</h2>
+        <p>
+            در LUMA، ما به زیبایی ظریف و مینیمال اعتقاد داریم. تخصص ما در طراحی، تولید و فروش جواهرات طلای خاص است. 
+            ما با دقت و ظرافت، قطعاتی را خلق می‌کنیم که نه تنها زیبایی شما را دوچندان کنند، بلکه داستان شخصیت شما را روایت کنند. 
+            هر قطعه در LUMA نشان‌دهنده تعهد ما به کیفیت و طراحی بی‌زمان است.
+        </p>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="service-card">
+            <h3>Design</h3>
+            <p>طراحی جواهرات سفارشی و منحصر به فرد بر اساس سلیقه شما.</p>
+        </div>
+        <div class="service-card">
+            <h3>Production</h3>
+            <p>تولید جواهرات با استفاده از بهترین متریال و دقت بالا.</p>
+        </div>
+        <div class="service-card">
+            <h3>Sale</h3>
+            <p>فروش و عرضه جواهرات خاص با ضمانت اصالت و کیفیت.</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <h2 class="section-title">گالری جواهرات</h2>
+        <p>به زودی نمونه‌های جدیدی از طراحی‌های ما در اینجا نمایش داده می‌شود.</p>
+        <div class="gallery-grid">
+            <div class="gallery-item">Minimal Ring</div>
+            <div class="gallery-item">Gold Necklace</div>
+            <div class="gallery-item">Elegant Earrings</div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact">
+        <img src="./logo.png" alt="LUMA Logo" class="footer-logo">
+        <h2 style="font-family: var(--font-en); margin-bottom: 20px;">ارتباط با ما</h2>
+        
+        <div class="contact-info">
+            <div class="contact-item">
+                <span>📞</span>
+                <a href="tel:09199684391">۰۹۱۹۹۶۸۴۳۹۱</a>
+            </div>
+            <div class="contact-item">
+                <span>✈️</span>
+                <a href="https://t.me/luma_gallery" target="_blank">@luma_gallery</a>
+            </div>
+            <div class="contact-item">
+                <span>📷</span>
+                <a href="https://instagram.com/luma.gold.minimal" target="_blank">@luma.gold.minimal</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>طراحی شده توسط <span>گروه C3</span> | تمامی حقوق محفوظ است &copy; 2024</p>
+        </div>
+    </footer>
+
+</body>
+</html>
