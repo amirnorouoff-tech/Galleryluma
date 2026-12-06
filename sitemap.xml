@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  
+  <!-- صفحه اصلی -->
+  <url>
+    <loc>https://amirnorouoff-tech.github.io/Galleryluma/</loc>
+    <lastmod>2024-05-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- بخش درباره ما -->
+  <url>
+    <loc>https://amirnorouoff-tech.github.io/Galleryluma/#about</loc>
+    <lastmod>2024-05-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- بخش خدمات -->
+  <url>
+    <loc>https://amirnorouoff-tech.github.io/Galleryluma/#services</loc>
+    <lastmod>2024-05-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- بخش گالری -->
+  <url>
+    <loc>https://amirnorouoff-tech.github.io/Galleryluma/#gallery</loc>
+    <lastmod>2024-05-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- بخش تماس با ما -->
+  <url>
+    <loc>https://amirnorouoff-tech.github.io/Galleryluma/#contact</loc>
+    <lastmod>2024-05-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+</urlset>
